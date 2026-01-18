@@ -32,8 +32,142 @@
   
 </nav>
 
-<section>
+<!-- Banner -->
+<section class="relative bg-[#0e0421] w-full h-[760px] flex flex-col items-center justify-center overflow-hidden py-20">
+  
+  <img src="assets/hero-bg.png" alt="Wave" class="absolute w-full opacity-100 y-[92px]">
+
+  <div class="relative flex items-center justify-center mb-10">
+    <img src="assets/hero-circle.png" alt="Circle" class="w-[350px] h-[350px]">
     
+    <img src="assets/microphone.png" alt="Mic" class="absolute w-[120px]">
+    
+    <span class="absolute top-5 right-5 bg-[#00FF94] text-black text-xs px-[16px] py-[8px] rounded-full border-radius: 1000px;
+box-shadow: 0px 3px 27px 0px rgba(0, 255, 136, 0.5); font-semibold text-lg
+    text-[22px]">
+      NEW
+    </span>
+  </div>
+
+  <div class="text-center z-10">
+    <h1 class="text-white text-6xl font-bold mb-4">TechWave</h1>
+    <p class="text-[#FFFFFF] max-w-md mx-auto mb-10 text-sm text-base">
+      Your daily dose of tech insights, productivity hacks, and personal growth
+    </p>
+
+    <!-- Buttons -->
+    <div class="flex gap-4 justify-center">
+      <button class="bg-gradient-to-tr from-[rgba(247,233,63,1)] via-[rgba(251,9,180,1)] to-[rgba(145,0,248,1)] text-white px-6 py-3 rounded-full font-bold flex items-center gap-2">
+        <i class="fa-brands fa-spotify"></i> Listen On Spotify
+      </button>
+      <button class="border border-teal-500 text-teal-400 px-6 py-3 rounded-full font-bold flex items-center gap-2 hover:bg-teal-500/10 transition">
+        <i class="fa-regular fa-envelope"></i> Subscribe
+      </button>
+    </div>
+  </div>
+
+</section>
+<!-- Banner Closed -->
+
+<section class="bg-[#0e0421] text-white py-20 px-4">
+  
+  <div class="max-w-4xl mx-auto text-center mb-24">
+    <h2 class="text-5xl font-bold mb-8">About The Podcast</h2>
+    
+    <div class="space-y-6 text-gray-300 text-lg leading-relaxed">
+      <p>
+        TechWave is your go-to podcast for staying ahead in the fast-paced world of technology.
+      </p>
+      <p>
+        We break down complex topics into digestible insights, explore productivity strategies that actually work, 
+        and share stories of personal growth from industry leaders.
+      </p>
+      <p class="pt-4">
+        Join thousands of young professionals and tech enthusiasts who start their day with TechWave.
+      </p>
+    </div>
+  </div>
+
+  <div class="max-w-6xl mx-auto border-t border-gray-800 mb-20"></div>
+
+  <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-12 text-center">
+    
+    <div>
+      <div class="text-[#00FF94] text-6xl font-black mb-2">150K+</div>
+      <div class="text-gray-400 font-medium tracking-widest text-sm uppercase">Monthly Listeners</div>
+    </div>
+
+    <div>
+      <div class="text-[#00FF94] text-6xl font-black mb-2">200+</div>
+      <div class="text-gray-400 font-medium tracking-widest text-sm uppercase">Episodes Published</div>
+    </div>
+
+    <div>
+      <div class="text-[#00FF94] text-6xl font-black mb-2 flex items-center justify-center gap-2">
+        4.9 <span class="text-[#00FF94]">★</span>
+      </div>
+      <div class="text-gray-400 font-medium tracking-widest text-sm uppercase">Average Rating</div>
+    </div>
+
+    <div>
+      <div class="text-[#00FF94] text-6xl font-black mb-2">50+</div>
+      <div class="text-gray-400 font-medium tracking-widest text-sm uppercase">Industry Experts</div>
+    </div>
+
+  </div>
+</section>
+
+<section class="bg-[#0e0421] py-24 px-6">
+  <div class="max-w-7xl mx-auto">
+    
+    <h2 class="text-white text-5xl font-bold text-center mb-16">Why Choose TechWave</h2>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6 auto-rows-[250px]">
+      
+      <div class="md:row-span-2 bg-[#1a0b3b] rounded-3xl p-8 border border-white/5 flex flex-col justify-end">
+        <div class="mb-6">
+          <img src="assets/headphone.png" alt="Audio" class="w-12 h-12 object-contain">
+        </div>
+        <h3 class="text-white text-2xl font-bold mb-4">Premium Audio Quality</h3>
+        <p class="text-gray-400 text-sm leading-relaxed">
+          Experience crystal-clear sound with professional-grade recording equipment and expert audio engineering. Every episode is mastered for optimal listening across all devices.
+        </p>
+      </div>
+
+      <div class="md:col-span-2 bg-[#1a0b3b] rounded-3xl p-8 border border-white/5 flex flex-col justify-center">
+        <div class="flex items-start gap-6">
+          <img src="assets/device.png" alt="Mobile" class="w-12 h-12 object-contain mt-2">
+          <div>
+            <h3 class="text-white text-2xl font-bold mb-2">Mobile Friendly</h3>
+            <p class="text-gray-400 text-sm">Listen on the go with seamless mobile experience and offline downloads.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="md:col-span-2 bg-[#1a0b3b] rounded-3xl p-8 border border-white/5 flex flex-col justify-center">
+        <div class="flex items-start gap-6">
+          <img src="assets/location.png" alt="Global" class="w-12 h-12 object-contain mt-2">
+          <div>
+            <h3 class="text-white text-2xl font-bold mb-2">Global Community</h3>
+            <p class="text-gray-400 text-sm">Connect with tech enthusiasts from over 120 countries worldwide.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="md:col-span-2 bg-[#1a0b3b] rounded-3xl p-8 border border-white/5 flex flex-col justify-center">
+        <i class="fa-solid fa-bolt-lightning text-5xl bg-gradient-to-tr from-yellow-400 via-pink-500 to-fuchsia-600 bg-clip-text text-transparent mb-4"></i>
+        <h3 class="text-white text-2xl font-bold mb-2">Exclusive Interviews</h3>
+        <p class="text-gray-400 text-sm max-w-xl">Get unprecedented access to industry titans, startup founders, and tech visionaries.</p>
+      </div>
+
+      <div class="bg-[#1a0b3b] rounded-3xl p-8 border border-white/5 flex flex-col justify-center">
+        <img src="assets/resource.png" alt="Resources" class="w-10 h-10 object-contain mb-4">
+        <h3 class="text-white text-2xl font-bold mb-2">Rich Resources</h3>
+        <p class="text-gray-400 text-sm">Access show notes, transcripts, and additional learning materials.</p>
+      </div>
+
+    </div>
+  </div>
 </section>
     </header>
     
